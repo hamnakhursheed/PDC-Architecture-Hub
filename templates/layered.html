@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layered Architecture</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+<body>
+
+<nav class="navbar">
+    <div class="logo">PDC Architecture Hub</div>
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/layered">Layered Architecture</a>
+        <a href="/distributed">Distributed Systems</a>
+        <a href="/lab">Lab</a>
+        <a href="/quiz">Quiz</a>
+    </div>
+</nav>
+
+<section class="section container">
+    <span class="tag">Software Architecture</span>
+    <h1 class="section-title">Layered Architecture</h1>
+
+    <div class="content-box">
+        <h2>What is Layered Architecture?</h2>
+        <p>
+            Layered Architecture is a software design approach in which
+            an application is divided into multiple layers. Each layer
+            has a specific responsibility and communicates with other
+            layers through defined interfaces.
+        </p>
+    </div>
+
+    <h2 class="section-title">Four Main Layers</h2>
+    <p class="section-subtitle">Click each layer to explore its responsibility.</p>
+
+    <div id="layersContainer" class="layer-list"></div>
+    <div id="layerDetails" class="detail-panel">
+        Select a layer to view its details.
+    </div>
+
+    <div class="content-box">
+        <h2>How Does It Work?</h2>
+        <ol>
+            <li>User interacts with the Presentation Layer.</li>
+            <li>Business Logic Layer processes the request.</li>
+            <li>Data Access Layer communicates with storage.</li>
+            <li>Database Layer stores or retrieves information.</li>
+            <li>The result returns to the user interface.</li>
+        </ol>
+    </div>
+
+    <div class="content-box">
+        <h2>Advantages</h2>
+        <ul>
+            <li>Easy maintenance and testing.</li>
+            <li>Separation of responsibilities.</li>
+            <li>Better code organization.</li>
+            <li>Individual layers can be modified more easily.</li>
+        </ul>
+    </div>
+
+    <div class="content-box">
+        <h2>Disadvantages</h2>
+        <ul>
+            <li>Extra layers can increase processing overhead.</li>
+            <li>Changes may sometimes affect multiple layers.</li>
+            <li>Strict layer separation may reduce flexibility.</li>
+        </ul>
+    </div>
+
+    <div class="content-box">
+        <h2>Real-World Example: Online Shopping</h2>
+        <p>
+            A customer places an order through a website. The interface
+            receives the order, business logic checks product availability,
+            data access sends database queries, and the database stores
+            the order information.
+        </p>
+    </div>
+</section>
+
+<footer class="footer">PDC Architecture Hub | Layered Architecture</footer>
+
+<script src="{{ url_for('static', filename='js/layered.js') }}"></script>
+</body>
+</html>

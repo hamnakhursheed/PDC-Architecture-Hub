@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knowledge Quiz | PDC Architecture Hub</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+<body>
+<nav class="navbar">
+    <div class="nav-container">
+        <a class="logo" href="/">PDC Architecture Hub</a>
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/layered">Layered Architecture</a>
+            <a href="/distributed">Distributed Systems</a>
+            <a href="/lab">Practical Lab</a>
+            <a href="/quiz">Quiz</a>
+        </div>
+    </div>
+</nav>
+
+<main class="container">
+    <section class="page-header">
+        <p class="eyebrow">TEST YOUR KNOWLEDGE</p>
+        <h1>Architecture Knowledge Quiz</h1>
+        <p>Check your understanding of layered architecture and distributed systems.</p>
+    </section>
+
+    <section class="content-box">
+        <label for="studentName">Your name</label>
+        <input id="studentName" type="text" placeholder="Enter your name">
+
+        <div id="quizQuestions"></div>
+
+        <button class="btn btn-primary" id="submitQuiz">Submit Quiz</button>
+        <div id="quizMessage" class="message"></div>
+    </section>
+
+    <section class="content-box">
+        <h2>Previous Quiz Results</h2>
+        <button class="btn" id="refreshResults">Refresh Results</button>
+        <div id="resultsArea"></div>
+    </section>
+</main>
+
+<footer class="footer">
+    <p>PDC Architecture Hub | Parallel and Distributed Computing</p>
+</footer>
+
+<script src="{{ url_for('static', filename='js/quiz.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Distributed System Organization</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+<body>
+
+<nav class="navbar">
+    <div class="logo">PDC Architecture Hub</div>
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/layered">Layered Architecture</a>
+        <a href="/distributed">Distributed Systems</a>
+        <a href="/lab">Lab</a>
+        <a href="/quiz">Quiz</a>
+    </div>
+</nav>
+
+<section class="section container">
+    <span class="tag">Parallel & Distributed Computing</span>
+    <h1 class="section-title">Distributed System Organization</h1>
+
+    <div class="content-box">
+        <h2>What is a Distributed System?</h2>
+        <p>
+            A distributed system is a collection of independent computers
+            connected through a network. These computers communicate and
+            coordinate with each other to achieve a common goal.
+            To users, the system may appear as one unified system.
+        </p>
+    </div>
+
+    <div class="content-box">
+        <h2>Main Components</h2>
+        <ul>
+            <li><b>Nodes:</b> Individual computers or devices in the system.</li>
+            <li><b>Network:</b> Connects nodes and allows communication.</li>
+            <li><b>Middleware:</b> Helps different components communicate.</li>
+            <li><b>Communication Protocols:</b> Rules used to exchange data.</li>
+        </ul>
+    </div>
+
+    <h2 class="section-title">Explore System Nodes</h2>
+    <p class="section-subtitle">Click a node to understand its role.</p>
+
+    <div id="nodesContainer" class="node-list"></div>
+
+    <div id="nodeDetails" class="detail-panel">
+        Select a node to view its information.
+    </div>
+
+    <div class="content-box">
+        <h2>Types of Distributed System Organization</h2>
+
+        <h3>1. Client-Server Architecture</h3>
+        <p>
+            In this model, clients send requests to a central server.
+            The server processes requests and returns responses.
+            Example: A web browser communicating with a website server.
+        </p>
+
+        <h3>2. Peer-to-Peer Architecture</h3>
+        <p>
+            In peer-to-peer systems, computers communicate directly.
+            Each peer can act as both a client and a server.
+            Example: Peer-to-peer file sharing.
+        </p>
+
+        <h3>3. Multi-Tier Organization</h3>
+        <p>
+            The application is organized into multiple distributed tiers,
+            such as presentation, application processing and database services.
+            Each tier may run on a different machine.
+        </p>
+    </div>
+
+    <div class="content-box">
+        <h2>Advantages</h2>
+        <ul>
+            <li>Resource sharing between computers.</li>
+            <li>Scalability by adding more nodes.</li>
+            <li>Improved availability through redundancy.</li>
+            <li>Supports geographically distributed users.</li>
+        </ul>
+    </div>
+
+    <div class="content-box">
+        <h2>Disadvantages</h2>
+        <ul>
+            <li>Network failures can interrupt communication.</li>
+            <li>Security and privacy are more challenging.</li>
+            <li>Coordination between nodes can be complex.</li>
+            <li>Data consistency can be difficult to maintain.</li>
+        </ul>
+    </div>
+
+    <div class="content-box">
+        <h2>Real-World Examples</h2>
+        <ul>
+            <li>Cloud computing platforms.</li>
+            <li>Online banking services.</li>
+            <li>Distributed databases.</li>
+            <li>Online shopping platforms.</li>
+        </ul>
+    </div>
+</section>
+
+<footer class="footer">
+    PDC Architecture Hub | Distributed System Organization
+</footer>
+
+<script src="{{ url_for('static', filename='js/distributed.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDC Architecture Hub</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+<body>
+
+<nav class="navbar">
+    <div class="logo">PDC Architecture Hub</div>
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/layered">Layered Architecture</a>
+        <a href="/distributed">Distributed Systems</a>
+        <a href="/lab">Architecture Lab</a>
+        <a href="/quiz">Quiz</a>
+    </div>
+</nav>
+
+<header class="hero">
+    <div class="container">
+        <span class="tag">Parallel & Distributed Computing</span>
+        <h1>Explore the World of <span>System Architecture</span></h1>
+        <p>
+            Learn how modern software systems are organized.
+            Explore Layered Architecture and Distributed System
+            Organization through explanations, examples and interactive activities.
+        </p>
+        <a class="btn" href="/layered">Start Learning</a>
+        <a class="btn btn-outline" href="/lab">Explore Lab</a>
+    </div>
+</header>
+
+<section class="section container">
+    <h2 class="section-title">Explore Main Concepts</h2>
+    <p class="section-subtitle">Understand two important concepts of PDC.</p>
+
+    <div class="cards">
+        <div class="card">
+            <div class="icon">🏛️</div>
+            <h3>Layered Architecture</h3>
+            <p>Understand how software is divided into different layers with separate responsibilities.</p>
+            <br>
+            <a class="btn" href="/layered">Learn More</a>
+        </div>
+
+        <div class="card">
+            <div class="icon">🌐</div>
+            <h3>Distributed System Organization</h3>
+            <p>Explore multiple connected computers working together as one system.</p>
+            <br>
+            <a class="btn" href="/distributed">Learn More</a>
+        </div>
+
+        <div class="card">
+            <div class="icon">⚙️</div>
+            <h3>Interactive Lab</h3>
+            <p>Create and save architecture simulations using REST API communication.</p>
+            <br>
+            <a class="btn" href="/lab">Open Lab</a>
+        </div>
+
+        <div class="card">
+            <div class="icon">📝</div>
+            <h3>Knowledge Quiz</h3>
+            <p>Test your understanding with multiple-choice questions.</p>
+            <br>
+            <a class="btn" href="/quiz">Start Quiz</a>
+        </div>
+    </div>
+</section>
+
+<section class="section container">
+    <h2 class="section-title">Learning Objectives</h2>
+    <div class="content-box">
+        <ul>
+            <li>Understand the meaning of Layered Architecture.</li>
+            <li>Identify the responsibilities of different software layers.</li>
+            <li>Understand the organization of distributed systems.</li>
+            <li>Explore client-server and peer-to-peer models.</li>
+            <li>Understand REST APIs and JSON communication.</li>
+        </ul>
+    </div>
+</section>
+
+<footer class="footer">
+    PDC Architecture Hub | Parallel and Distributed Computing<br>
+    Student Name: [Your Name] | Student ID: [Your ID]
+</footer>
+
+</body>
+</html>

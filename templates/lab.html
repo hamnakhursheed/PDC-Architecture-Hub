@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Architecture Lab</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+<body>
+
+<nav class="navbar">
+    <div class="logo">PDC Architecture Hub</div>
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/layered">Layered</a>
+        <a href="/distributed">Distributed</a>
+        <a href="/lab">Lab</a>
+        <a href="/quiz">Quiz</a>
+    </div>
+</nav>
+
+<section class="section container">
+    <span class="tag">Interactive Practical</span>
+    <h1 class="section-title">Architecture Simulation Lab</h1>
+
+    <div class="content-box">
+        <h2>Create a New Simulation</h2>
+
+        <form id="simulationForm">
+            <label>Choose Architecture</label>
+            <select id="architecture" required>
+                <option value="Layered Architecture">Layered Architecture</option>
+                <option value="Distributed System Organization">
+                    Distributed System Organization
+                </option>
+            </select>
+
+            <label>Simulation Title</label>
+            <input type="text" id="simulationTitle"
+                   placeholder="Enter simulation title" required>
+
+            <label>Description</label>
+            <textarea id="simulationDescription"
+                      placeholder="Describe your simulation"></textarea>
+
+            <button class="btn" type="submit">Save Simulation</button>
+        </form>
+
+        <p id="simulationMessage"></p>
+    </div>
+
+    <div class="content-box">
+        <h2>Saved Simulations</h2>
+        <button class="btn" type="button" id="refreshSimulations">
+            Refresh Records
+        </button>
+
+        <div style="overflow-x:auto">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Architecture</th>
+                        <th>Title</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="simulationsTable"></tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">PDC Architecture Hub | Interactive Lab</footer>
+
+<script src="{{ url_for('static', filename='js/lab.js') }}"></script>
+</body>
+</html>
